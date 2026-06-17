@@ -147,8 +147,6 @@ GET http://localhost:8080/<projeto>/api/disciplinas?situacao=aprovado
 
 ## 👥 Integrantes do Grupo
 
-> Edite esta seção com os nomes reais do grupo.
-
 - Giulia Maia
 - Natália Isabel
 - Yara Almeida
